@@ -1,4 +1,4 @@
-users
+# users
 
 |     column name | data type | details                   |
 |----------------:|-----------|---------------------------|
@@ -14,7 +14,7 @@ users
 * index on email, unique: true
 * index on session_token, unique: true
 
-videos
+# videos
 
 | column name | data type | details                        |
 |------------:|-----------|--------------------------------|
@@ -27,7 +27,7 @@ videos
 * creator_id references users
 * index on creator_id
 
-likes
+# likes
 
 | column name | data type | details                        |
 |------------:|-----------|--------------------------------|
