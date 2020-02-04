@@ -1,4 +1,6 @@
 
 
 Welcome to the TikTok wiki!
-[MVP](https://github.com/sdipietro/TikTok/wiki/MVP)
+
+
+* [MVP](https://github.com/sdipietro/TikTok/wiki/MVP)
