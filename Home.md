@@ -7,3 +7,4 @@ Welcome to the TikTok wiki!
 * [Database Schema](https://github.com/sdipietro/TikTok/wiki/Schema)
 * [Sample State](https://github.com/sdipietro/TikTok/wiki/Sample-State)
 * [Frontend Routes](https://github.com/sdipietro/TikTok/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/sdipietro/TikTok/wiki/Backend-Routes)
