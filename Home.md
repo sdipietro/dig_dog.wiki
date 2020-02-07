@@ -6,3 +6,4 @@ Welcome to the TikTok wiki!
 * [MVP List](https://github.com/sdipietro/TikTok/wiki/MVP)
 * [Database Schema](https://github.com/sdipietro/TikTok/wiki/Schema)
 * [Sample State](https://github.com/sdipietro/TikTok/wiki/Sample-State)
+* [Frontend Routes](https://github.com/sdipietro/TikTok/wiki/Frontend-Routes)
