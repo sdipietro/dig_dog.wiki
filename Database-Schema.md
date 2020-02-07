@@ -13,19 +13,45 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* has_many comments
+* has_many authored_likes
+* has_many videos
+* has_many in_follows, foreign_key: followee_id - followers table
+* has_many out_follows, foreign_key: follower_id - followers table
+* has_many followers(as a followee through in_follows - followers table
+* has_many following(as a follower through out_follows - followers table
 
 # videos
 
 | column name | data type | details                        |
 |------------:|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| body        | string    | not null                       |
+| video_url   | string    | not null                       |
 | creator_id  | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* creator_id references users
 * index on creator_id
+* has_many comments
+* has_many likes
+* belongs_to creator, foreign_key: creator_id - users table
+
+# comments
+
+| column name | data type | details                        |
+|------------:|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign key |
+| video_id    | integer   | not null, indexed, foreign key |
+| body        | text      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* index on user_id
+* index on video_id
+* has_many comments
+* belongs_to author, foreign_key: author_id - users table
+* belongs_to video, foreign_key: video_id - videos table
 
 # likes
 
@@ -37,6 +63,23 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* user_id references users
-* video_id references chirps
-* index on [:video_id, :user_id], unique: true
+* index on user_id
+* index on video_id
+* belongs_to author, foreign_key: user_id - users table
+* belongs_to video, foreign_key: video_id - videos table
+
+# followers
+
+| column name | data type | details                        |
+|------------:|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| followee_id | integer   | not null, indexed, foreign key |
+| follower_id | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* index on followee_id
+* index on follower_id
+* has_many comments
+* belongs_to followee, foreign_key: followee_id - users table
+* belongs_to follower, foreign_key: follower_id - users table
