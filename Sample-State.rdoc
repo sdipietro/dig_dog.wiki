@@ -8,7 +8,8 @@
         caption: "caption 1",
         comments: 5,
         likes: 5,
-        commentIds: [1, 2, 3,...]
+        commentIds: [1, 2, 3,...],
+        likeCount: 10
       },
       2: {
         id: 2,
@@ -17,7 +18,8 @@
         caption: "caption 2",
         comments: 5,
         likes: 5,
-        commentIds: [4, 5, 6,...]
+        commentIds: [4, 5, 6,...],
+        likeCount: 10
       },
       3: {
         id: 1,
@@ -26,24 +28,28 @@
         caption: "caption 3",
         comments: 5,
         likes: 5,
-        commentIds: [7, 8, 9,...]
+        commentIds: [7, 8, 9,...],
+        likeCount: 10
       }
     },
     users: {
       1: {
         id: 1,
         username: "user1",
-        videoIds:[1]
+        videoIds:[1],
+        likeIds: [2,3]
       },
       2: {
         id: 2,
         username: "user2",
-        videoIds: [2]
+        videoIds: [2],
+        likeIds: [1,2,3]
       },
       3: {
         id: 3,
         username: "user3",
-        videoIds: [3]
+        videoIds: [3],
+        likeIds: [1]
       }
     },
     comments: {
