@@ -72,7 +72,7 @@
         body: "comment 3"
       }
     }
-    videoLikes: {
+    */videoLikes: {
       10: {
         likerId: 1,
         videoId: 1,
@@ -85,7 +85,7 @@
         likerId: 3,
         videoId: 3,
       },
-    }
+    }*/
   },
   ui: {
     loading: true/false
