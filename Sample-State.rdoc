@@ -33,17 +33,17 @@
       1: {
         id: 1,
         username: "user1",
-        postsIds:[1]
+        videoIds:[1]
       },
       2: {
         id: 2,
         username: "user2",
-        postsIds: [2]
+        videoIds: [2]
       },
       3: {
         id: 3,
         username: "user3",
-        postsIds: [3]
+        videoIds: [3]
       }
     },
     comments: {
