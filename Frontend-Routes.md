@@ -1,9 +1,10 @@
+# Hierarchy
 * Root
   * App
     * NavBar
     * Main
     * Aside(footer)
-
+# Frontend Routes
 * /
   * Feed(if logged in else redirect to Splash)
 
