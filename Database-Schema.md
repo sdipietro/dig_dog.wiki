@@ -4,8 +4,7 @@
 |----------------:|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
-| first_name      | string    | not null                  |
-| last_name       | string    | optional                  |
+| name            | string    | optional                  |
 | email           | string    | not null, indexed, unique |
 | bio             | string    | optional                  |
 | password_digest | string    | not null                  |
