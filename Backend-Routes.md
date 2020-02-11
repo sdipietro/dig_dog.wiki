@@ -20,7 +20,7 @@
 * DELETE /comments/:comment_id - deletes a comment
 ### likes
 * POST /api/videos/:video_id/likes - like a video
-* DELETE /api/videos/:video_id/likes/:like_id - unlike a video ????
+* DELETE /api/videos/:video_id/likes - unlike a video
 ### followers
 * POST /api/followers - follows a user
 * DELETE /api/followers/:follower_id - unfollows a user
