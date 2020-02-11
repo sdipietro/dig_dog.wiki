@@ -5,7 +5,7 @@
     * Aside(footer)
 
 * /
-  * Feed(if logged in else redirect to SessionForm)
+  * Feed(if logged in else redirect to Splash)
 
 * /signup
   * SessionForm
@@ -17,10 +17,10 @@
   * UserProfile
 
 * /videos/new
-  * PostForm
+  * PostVideoForm
 
 * /videos/:videoId
-  * PostShow
+  * VideoShow
 
 * /videos/:videoId/edit
-  * PostEditForm
+  * VideoEditForm
