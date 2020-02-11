@@ -6,18 +6,14 @@
         videoSrc: "video_1.avi",
         creatorId: 1,
         caption: "caption 1",
-        comments: 5,
-        likes: 5,
         commentIds: [1, 2, 3,...],
-        likeCount: 10
+        likeCount: 5
       },
       2: {
         id: 2,
         videoSrc: "video_2.avi",
         creatorId: 2,
         caption: "caption 2",
-        comments: 5,
-        likes: 5,
         commentIds: [4, 5, 6,...],
         likeCount: 10
       },
@@ -26,10 +22,8 @@
         videoSrc: "video_3.avi",
         creatorId: 3,
         caption: "caption 3",
-        comments: 5,
-        likes: 5,
         commentIds: [7, 8, 9,...],
-        likeCount: 10
+        likeCount: 8
       }
     },
     users: {
@@ -37,19 +31,22 @@
         id: 1,
         username: "user1",
         videoIds:[1],
-        likeIds: [2,3]
+        likedVideoIds: [2,3],
+        likedCommentIds: [5]
       },
       2: {
         id: 2,
         username: "user2",
         videoIds: [2],
-        likeIds: [1,2,3]
+        likeVideoIds: [1,2,3],
+        likedCommentIds: [3]
       },
       3: {
         id: 3,
         username: "user3",
         videoIds: [3],
-        likeIds: [1]
+        likeVideoIds: [1],
+        likedCommentIds: [4]
       }
     },
     comments: {
@@ -72,20 +69,6 @@
         body: "comment 3"
       }
     }
-    */videoLikes: {
-      10: {
-        likerId: 1,
-        videoId: 1,
-      },
-      11: {
-        likerId: 2,
-        videoId: 2,
-      },
-      12: {
-        likerId: 3,
-        videoId: 3,
-      },
-    }*/
   },
   ui: {
     loading: true/false
@@ -93,5 +76,5 @@
   errors: {
     login: ["Incorrect username/password combination"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 3 }
 }
