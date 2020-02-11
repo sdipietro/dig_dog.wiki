@@ -9,12 +9,12 @@ TikTok, a TikTok clone, is a social media application that allows users to publi
 * Logged in users can post videos
 * Users can view a feed of videos
 * Logged in users can delete existing videos
-## 4. Likes (2/15-2/16)
-* Logged in users can 'like' videos
+## 4. Commenting on videos (2/15-2/16)
+* Users can comment on videos
+## 5. Likes (2/17-2/18)
+* Logged in users can 'like' videos and comments
 * The like count is displayed for each video
-## 5. Dashboard and Profile (2/17-2/18)
+## 6. Dashboard and Profile (2/19-2/21)
 * Users have a private dashboard of other user's videos
 * Users have a public profile of their own videos
-## 6. Search Users (2/19-2/21)
-* Users can search for other users to see that user's profile
 ## 7. Production README (2/21/20)
