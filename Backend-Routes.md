@@ -3,7 +3,7 @@
 ## API Endpoints
 ### users
 * GET /api/users/:user_id - returns a specific user
-* POST /api/users - creates a user
+* POST /api/user - creates a user
 * PATCH /api/users/:user_id/edit - edits a specific user's information
 ### session
 * POST /api/session - sign in
