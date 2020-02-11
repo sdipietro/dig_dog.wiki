@@ -13,7 +13,7 @@
 * GET /api/users/:user_id - returns all videos of a specific user
 * GET /api/videos/:video_id - returns a specific video
 * POST /api/video - creates a new video
-* PATCH /api/videos/:video_id - edits a post
+* PATCH /api/videos/:video_id - edits a video post
 * DELETE /api/videos/:video_id - deletes a video
 ### comments
 * POST /api/videos/:video_id/comments - creates a comment
