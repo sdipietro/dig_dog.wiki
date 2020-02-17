@@ -1,7 +1,7 @@
 ## Hierarchy
 * Root
   * App
-    * NavBa#
+    * NavBar
     * Main
     * Aside(footer)
 ## Frontend Routes
