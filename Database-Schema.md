@@ -60,15 +60,15 @@
 | column name | data type | details                        |
 |------------:|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
+| author_id   | integer   | not null, indexed, foreign key |
 | likeable_id | integer   | not null, indexed, foreign key |
 |likeable_type| string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on user_id
+* index on author_id
 * index on video_id
-* belongs_to author, foreign_key: user_id - users table
+* belongs_to author, foreign_key: author_id - users table
 * belongs_to imageable, foreign_key: imageable_id polymorphic: true - videos/comments table
 
 # followers
