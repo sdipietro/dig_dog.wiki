@@ -71,7 +71,7 @@
 * belongs_to author, foreign_key: author_id - users table
 * belongs_to imageable, foreign_key: imageable_id polymorphic: true - videos/comments table
 
-# followers
+# follows
 
 | column name | data type | details                        |
 |------------:|-----------|--------------------------------|
